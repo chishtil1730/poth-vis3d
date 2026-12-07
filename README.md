@@ -4,7 +4,7 @@ A computer-vision pipeline for pothole detection, relative-depression estimation
 
 ## Project overview
 
-- **`video-to-img.py`** — converts an input video into normalized frames in `output/frames/`.
+- **`video-to-img.py`** — converts an video into normalized frames in `output/frames/`.
 - **`pothole_detection.py`** — detects potholes and saves results under `output/pothole_results/`.
 - **`scene_tracking.py`** — tracks features across frames and writes tracking data to `output/scene_tracking/`.
 - **`pothole_geometry_net/`** — contains `train.py` for training and `infer.py` for generating pothole probability, relative-depression, and uncertainty maps in `output/depth_results/`.
