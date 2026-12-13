@@ -8,7 +8,7 @@ A computer-vision pipeline for pothole detection, relative-depression estimation
 - **`pothole_detection.py`** — detects potholes and saves results under `output/pothole_results/`.
 - **`scene_tracking.py`** — tracks features across frames and writes tracking data to `output/scene_tracking/`.
 - **`pothole_geometry_net/`** — contains `train.py` for training and `infer.py` for generating pothole probability, relative-depression, and uncertainty maps in `output/depth_results/`.
-- **`camera_pose_generator.py`** — estimates a monocular camera trajectory and exports pose and sparse-point-cloud files to `output/reconstruction/`.
+- **`camera_pose_generator.py`** — estimates a camera trajectory and exports pose and sparse-point-cloud files to `output/reconstruction/`.
 - **`dtv.py`** — combines the generated depression maps into a video.
 - **`live_pipeline.py`** — intended entry point for processing a camera or video source live, if the script and its dependencies are configured.
 
